@@ -20,11 +20,6 @@ npm test       # runs the tests in test/
 - `public/`: the page and its script.
 - `test/`: tests, using Node's built-in test runner.
 
-## Your task
-
-See the work sample brief on insiderOne: add saved jobs (save, list, remove),
-with tests, and add a short section to this README about what you built.
-
 ## Saved jobs (what I built)
 
 Added the ability for students to save jobs and come back to them later, keeping
@@ -83,5 +78,4 @@ promise queue so rapid clicks or crashes don't corrupt or overwrite the file.
 
 I used an AI coding assistant to help write the initial implementation across
 `lib/saved.js`, the new routes in `server.js`, the UI updates in `public/`, and
-`test/saved.test.js`. *(Update this line with anything you reviewed or changed
-by hand before submitting.)*
+`test/saved.test.js`.
